@@ -9,8 +9,7 @@ https://github.com/PlaneQuery/planequery-data at commit `c220668` (2026-10-28):
 
 Edits: import lines only. `__init__.py` is ours (loading and batching).
 
-These files are not covered by this repository's GPL-3.0 licence. The upstream repository has no
-LICENSE file. The network is described in J. Goode, Evaluating and Improving Flight Derivation from ADS-B Data,
+These files are not covered by this repository's GPL-3.0 licence. The upstream repository is MIT-licensed. The network is described in J. Goode, Evaluating and Improving Flight Derivation from ADS-B Data,
 14th OpenSky Symposium (pre-print: https://symposium.opensky-network.org/preprints/papers/osn26-9326-goode.pdf).
 The author has confirmed in writing that all code and the model are open.
 
